@@ -211,7 +211,9 @@ export const interestsData: {
   title: "My Watchlist: Beyond the Code",
   items: [
     { name: 'Reading Sci-Fi', icon: 'BookOpen' },
-    { name: 'Gaming', icon: 'MonitorPlay' },
+    { name: 'Travelling', icon: 'Rocket' },
+    { name: 'Journaling', icon: 'Type' },
+    { name: 'Curious Learning', icon: 'BrainCircuit' },
     { name: 'Exploring new Tech', icon: 'Sparkles' },
     { name: 'UI/UX Trends', icon: 'Layers3' },
   ],
