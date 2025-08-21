@@ -25,7 +25,7 @@ export default function Home() {
               <CardTitle className="text-xl md:text-2xl font-bold">{aboutData.title}</CardTitle>
             </CardHeader>
             <CardContent>
-              <p className="text-foreground/80">{aboutData.content}</p>
+              <p className="text-foreground/80 whitespace-pre-wrap">{aboutData.content}</p>
             </CardContent>
           </Card>
         </section>

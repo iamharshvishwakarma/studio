@@ -22,7 +22,7 @@ export const heroData = {
 
 export const aboutData = {
   title: "Harsh's Story: The Journey of an Innovator",
-  content: 'Passionate about leveraging technology to solve complex problems, I am on a journey to become a proficient Software Engineer and AI/ML specialist. My academic path and project experiences have equipped me with a strong foundation in both theoretical concepts and practical applications. I thrive in collaborative environments, bringing a blend of technical acumen and strong soft skills like leadership and project management. My goal is to contribute to innovative projects in Software Engineering, AI/ML, and Data Science, creating impactful solutions.',
+  content: "Currently pursuing a Bachelor of Technology in Artificial Intelligence and Machine Learning from Pranveer Singh Institute of Technology (PSIT Kanpur), which fuels my passion for AI and ML.\n\nAs a curious and passionate individual, I thrive at the intersection of technology and creativity. With a keen interest in Artificial Intelligence and Machine Learning, I'm always excited to explore new frontiers and innovative applications.\n\nWhen I'm not delving into the world of AI, you can find me expressing my creativity through Graphic Design, crafting compelling stories as a Content Writer, or capturing life's beauty through Photography.\n\nAs a fauji brat, I've had the privilege of exploring every corner of India, fostering my love for travel and discovery. My curious mind and wanderlust spirit drive me to experience new cultures, meet new people, and uncover hidden gems.\n\nI'm a strong believer in the power of connections and collaborations. I love meeting new people, learning about their experiences, and sharing knowledge to grow together. Let's connect and unlock new opportunities!\n\nFeel free to reach out if you're interested in discussing AI, creative projects, or simply want to say hello!",
 };
 
 export const educationData = {
@@ -41,7 +41,7 @@ export const educationData = {
       degree: 'Class XII',
       period: '05/2021 - 05/2022',
       details: 'GPA: 8.0/10',
-      image: 'https://placehold.co/400x225',
+      image: 'https://placehold.co/400x225.png',
       dataAiHint: 'school campus',
     },
     {
@@ -49,7 +49,7 @@ export const educationData = {
       degree: 'Class X',
       period: '05/2019 - 05/2020',
       details: 'GPA: 8.2/10',
-      image: 'https://placehold.co/400x225',
+      image: 'https://placehold.co/400x225.png',
       dataAiHint: 'classroom students',
     },
   ],
