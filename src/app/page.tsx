@@ -9,6 +9,7 @@ import { aboutData, educationData, projectsData, skillsData, extracurricularData
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { CarouselItem } from '@/components/ui/carousel';
+import { Icon } from '@/components/icon';
 
 export default function Home() {
   return (
@@ -83,7 +84,7 @@ export default function Home() {
                     <div className="pl-2">
                         <Card className="w-[300px] md:w-[350px] bg-card border-0">
                             <CardHeader className="flex-row items-center gap-4">
-                                <item.icon className="w-8 h-8 text-primary"/>
+                                <Icon name={item.icon} className="w-8 h-8 text-primary"/>
                                 <CardTitle>{item.title}</CardTitle>
                             </CardHeader>
                             <CardContent>
@@ -115,7 +116,7 @@ export default function Home() {
                     <div className="pl-2">
                         <Card className="w-[200px] bg-card border-0">
                             <CardContent className="p-4 flex flex-col items-center justify-center gap-2">
-                                <item.icon className="w-8 h-8 text-primary"/>
+                                <Icon name={item.icon} className="w-8 h-8 text-primary"/>
                                 <span className="font-semibold">{item.name}</span>
                             </CardContent>
                         </Card>

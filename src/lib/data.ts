@@ -1,4 +1,4 @@
-import { Type, Bot, BrainCircuit, Code, Users, Award, Chef, Rocket, BookOpen, Layers3, MonitorPlay, Sparkles } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 
 export const navLinks = [
   { name: 'Home', href: '#hero' },
@@ -55,7 +55,33 @@ export const educationData = {
   ],
 };
 
-export const projectsData = {
+export type IconName = 
+  | 'Sparkles'
+  | 'Type'
+  | 'Layers3'
+  | 'Rocket'
+  | 'BrainCircuit'
+  | 'Code'
+  | 'ChefHat'
+  | 'Bot'
+  | 'Users'
+  | 'Award'
+  | 'BookOpen'
+  | 'MonitorPlay';
+
+export const projectsData: {
+  title: string;
+  items: {
+    id: string;
+    title: string;
+    subtitle: string;
+    synopsis: string;
+    icons: { icon: IconName; label: string }[];
+    image: string;
+    dataAiHint: string;
+    description: string;
+  }[];
+} = {
   title: 'Featured Productions: My Innovation Portfolio',
   items: [
     {
@@ -64,9 +90,9 @@ export const projectsData = {
       subtitle: 'AI-powered Learning Platform',
       synopsis: 'Led Product design, UI/UX development, and project planning, ensuring user-centric interface and functionality. Integrated Artificial Intelligence such as a PDF Summarizer.',
       icons: [
-        { icon: Sparkles, label: 'AI Integration' },
-        { icon: Type, label: 'UI/UX Design' },
-        { icon: Layers3, label: 'Product Design' },
+        { icon: 'Sparkles', label: 'AI Integration' },
+        { icon: 'Type', label: 'UI/UX Design' },
+        { icon: 'Layers3', label: 'Product Design' },
       ],
       image: 'https://placehold.co/400x600',
       dataAiHint: 'education technology',
@@ -78,9 +104,9 @@ export const projectsData = {
       subtitle: 'ML for Aerospace Safety',
       synopsis: 'A predictive model in Python using TensorFlow and Decision Tree Classifier to forecast rocket launch failures (over 85% accuracy). Contributed to Ground Control Software Integration, improving operational safety with early failure alerts.',
       icons: [
-        { icon: Rocket, label: 'Aerospace Tech' },
-        { icon: BrainCircuit, label: 'TensorFlow' },
-        { icon: Code, label: 'Python' },
+        { icon: 'Rocket', label: 'Aerospace Tech' },
+        { icon: 'BrainCircuit', label: 'TensorFlow' },
+        { icon: 'Code', label: 'Python' },
       ],
       image: 'https://placehold.co/400x600',
       dataAiHint: 'rocket launch',
@@ -92,9 +118,9 @@ export const projectsData = {
       subtitle: 'Personalized Culinary AI',
       synopsis: 'Designed a Machine Learning-based web application that personalizes recipe suggestions based on available ingredients (81% accuracy). Led a 3-member team, guiding design, development, and deployment. Created high-fidelity UI/UX prototypes using Figma.',
       icons: [
-        { icon: Chef, label: 'Recommendation System' },
-        { icon: Bot, label: 'Machine Learning' },
-        { icon: Users, label: 'Team Leadership' },
+        { icon: 'ChefHat', label: 'Recommendation System' },
+        { icon: 'Bot', label: 'Machine Learning' },
+        { icon: 'Users', label: 'Team Leadership' },
       ],
       image: 'https://placehold.co/400x600',
       dataAiHint: 'cooking ingredients',
@@ -121,23 +147,30 @@ export const skillsData = {
   ],
 };
 
-export const extracurricularData = {
+export const extracurricularData: {
+  title: string;
+  items: {
+    title: string;
+    description: string;
+    icon: IconName;
+  }[];
+} = {
   title: 'Special Features & Accolades',
   items: [
     {
       title: 'Event Head at PSIT Vyomnauts',
       description: 'Led and managed multiple successful events organized within the college, ensuring smooth execution and high student engagement.',
-      icon: Award
+      icon: 'Award'
     },
     {
       title: 'Chair at IEEE-Robotics & Automation Society',
       description: 'Oversaw initiatives to promote robotics, innovation, and student involvement.',
-      icon: Bot
+      icon: 'Bot'
     },
     {
       title: '200+ DSA Problems Solved',
       description: 'Solved 200+ Problem Solving Questions of Data Structure on LeetCode, HackerRank, etc.',
-      icon: Code
+      icon: 'Code'
     },
   ],
 };
@@ -168,12 +201,18 @@ export const certificationsData = {
   ]
 }
 
-export const interestsData = {
+export const interestsData: {
+  title: string;
+  items: {
+    name: string;
+    icon: IconName;
+  }[];
+} = {
   title: "My Watchlist: Beyond the Code",
   items: [
-    { name: 'Reading Sci-Fi', icon: BookOpen },
-    { name: 'Gaming', icon: MonitorPlay },
-    { name: 'Exploring new Tech', icon: Sparkles },
-    { name: 'UI/UX Trends', icon: Layers3 },
+    { name: 'Reading Sci-Fi', icon: 'BookOpen' },
+    { name: 'Gaming', icon: 'MonitorPlay' },
+    { name: 'Exploring new Tech', icon: 'Sparkles' },
+    { name: 'UI/UX Trends', icon: 'Layers3' },
   ],
 };

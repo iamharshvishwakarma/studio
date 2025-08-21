@@ -6,18 +6,11 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription, Di
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Play } from 'lucide-react';
+import type { projectsData } from '@/lib/data';
+import { Icon } from './icon';
 
 type ProjectCardProps = {
-  project: {
-    id: string;
-    title: string;
-    subtitle: string;
-    synopsis: string;
-    icons: { icon: React.ElementType; label: string }[];
-    image: string;
-    dataAiHint: string;
-    description: string;
-  };
+  project: (typeof projectsData)['items'][number];
 };
 
 export function ProjectCard({ project }: ProjectCardProps) {
@@ -59,7 +52,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
             <div className="flex flex-wrap gap-2 mt-4">
               {project.icons.map((item, index) => (
                 <Badge key={index} variant="secondary" className="flex items-center gap-2">
-                  <item.icon className="h-4 w-4" />
+                  <Icon name={item.icon} className="h-4 w-4" />
                   <span>{item.label}</span>
                 </Badge>
               ))}
